@@ -15,7 +15,7 @@
   --lpanel: #dadfe7;
   --lkey: #fcfdff;
   --lkey-edge: 0 2px 0 #b8c0cc;
-  /* Pinrow's drawings: a mint-grey desk behind a navy panel. */
+  /* PointSlate's drawings: a mint-grey desk behind a navy panel. */
   --mint: #e1edeb;
   --navy: #18263b;
   --mono: "Atkinson Mono", ui-monospace, "DejaVu Sans Mono", monospace;
@@ -117,7 +117,7 @@ figcaption { font-size: .9rem; margin-top: 16px; }
 .rows b { font-size: 1.1rem; }
 .rows span { color: var(--ink-dim); }
 
-/* ---------- Pinrow page ---------- */
+/* ---------- PointSlate page ---------- */
 .plans { background: var(--navy); color: var(--light); }
 .plans .lede { color: #c8d0dc; }
 .feats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px clamp(28px, 4vw, 56px); margin-top: 48px; }
