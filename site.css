@@ -1,0 +1,147 @@
+/* dlnkd.com. Colours and type follow the PointKeys site (dlnkd.com/pointkeys/).
+   Atkinson Hyperlegible Next and Mono, SIL Open Font License (fonts/OFL.txt). */
+@font-face { font-family: "Atkinson"; src: url(/fonts/atkinson-next.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Atkinson Mono"; src: url(/fonts/atkinson-mono.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
+
+:root {
+  --night: #12161d;
+  --key: #2e3644;
+  --light: #ecf0f6;
+  --light-dim: #9aa4b5;
+  --blue: #3d7bd9;
+  --paper: #ffffff;
+  --ink: #1c2129;
+  --ink-dim: #545e6e;
+  --lpanel: #dadfe7;
+  --lkey: #fcfdff;
+  --lkey-edge: 0 2px 0 #b8c0cc;
+  /* Pinrow's drawings: a mint-grey desk behind a navy panel. */
+  --mint: #e1edeb;
+  --navy: #18263b;
+  --mono: "Atkinson Mono", ui-monospace, "DejaVu Sans Mono", monospace;
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.6 "Atkinson", system-ui, sans-serif;
+  overflow-x: clip;
+}
+img { max-width: 100%; height: auto; display: block; }
+h1, h2, h3 { margin: 0 0 .45em; line-height: 1.08; }
+h1 { font-size: clamp(2.5rem, 6vw, 4.4rem); font-weight: 800; letter-spacing: -.025em; }
+h2 { font-size: clamp(1.9rem, 4vw, 2.9rem); font-weight: 800; letter-spacing: -.015em; }
+h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.25; }
+p { margin: 0 0 1em; text-wrap: pretty; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+figure { margin: 0; }
+figcaption { font-size: .9rem; margin-top: 16px; }
+.band { padding: clamp(56px, 8vw, 104px) max(5vw, 18px); }
+.inner { max-width: 1240px; margin: 0 auto; }
+.lede { font-size: 1.2rem; max-width: 34em; }
+.small { font-size: .92rem; }
+
+/* ---------- Header: the brand is a keycap, like the keys on PointKeys ---------- */
+.site { padding: 0 max(5vw, 18px); }
+.top { max-width: 1240px; margin: 0 auto; display: flex; align-items: center; gap: 28px; padding: 22px 0; }
+.brand { display: inline-flex; align-items: center; gap: 12px; font-weight: 800; font-size: 1.3rem; letter-spacing: -.01em; text-decoration: none; }
+.cap {
+  display: grid; place-items: center; width: 36px; height: 36px;
+  background: var(--key); color: var(--light);
+  border-radius: 5px; font-size: 1.05rem;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.1), 0 3px 0 #b8c0cc;
+}
+.top nav { margin-left: auto; display: flex; gap: 26px; flex-wrap: wrap; }
+.top nav a { text-decoration: none; color: var(--ink-dim); font-weight: 700; font-size: .98rem; }
+.top nav a:hover { color: var(--ink); }
+@media (max-width: 480px) { .top { gap: 16px; } .top nav { gap: 16px; } .top nav a { font-size: .92rem; } }
+/* The Software link only jumps to the section below the headline, so it goes first when space runs out. */
+@media (max-width: 380px) { .top nav .opt { display: none; } }
+
+.hero { padding-top: clamp(28px, 5vw, 72px); padding-bottom: clamp(48px, 7vw, 96px); }
+.hero .lede { color: var(--ink-dim); margin-bottom: 0; }
+
+/* ---------- A project: words on one side, the thing itself on the other ---------- */
+.proj { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px clamp(32px, 5vw, 80px); align-items: center; }
+@media (max-width: 900px) { .proj { grid-template-columns: minmax(0, 1fr); } }
+.proj h2 { font-size: clamp(2.2rem, 4.6vw, 3.4rem); }
+
+.status { display: flex; align-items: center; gap: 10px; margin: 0 0 18px; font: 700 .85rem/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; }
+.status::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: currentColor; }
+
+.pk {
+  color: var(--light);
+  background:
+    radial-gradient(ellipse 50% 70% at 76% 50%, rgba(61,123,217,.26), rgba(61,123,217,0) 70%),
+    var(--night);
+}
+.pk .lede { color: #c8d0dc; }
+.pk .small, .pk figcaption { color: #b3bccb; }
+.pk .status { color: #6fd39a; }
+
+.pr { background: var(--mint); }
+.pr .lede, .pr .small, .pr figcaption { color: #44515f; }
+.pr .status { color: #5446b0; }
+.pr figure img { filter: drop-shadow(0 18px 30px rgba(24,38,59,.18)); }
+
+.actions { display: flex; flex-wrap: wrap; align-items: baseline; gap: 14px 28px; margin: 30px 0 22px; }
+.go {
+  display: inline-block;
+  /* Darker than the keyboard's accent blue, so the white label passes 4.5:1. */
+  background: #2e6ac5; color: #fff;
+  font-weight: 800; font-size: 1.08rem; text-decoration: none;
+  padding: 15px 26px 14px; border-radius: 5px;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 3px 0 #17407e;
+}
+.go:hover { background: #2259ac; }
+.go:active { transform: translateY(2px); box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 1px 0 #17407e; }
+.more { font-weight: 700; text-decoration: none; border-bottom: 2px solid color-mix(in srgb, currentColor 35%, transparent); padding-bottom: 2px; }
+.more:hover { border-bottom-color: currentColor; }
+
+/* ---------- Help: links drawn as light keys, as on the PointKeys site ---------- */
+.help { background: var(--lpanel); }
+.help .grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px clamp(32px, 6vw, 96px); align-items: start; }
+@media (max-width: 860px) { .help .grid { grid-template-columns: minmax(0, 1fr); } }
+.help .lede { color: var(--ink-dim); }
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows a {
+  display: grid; gap: 2px; text-decoration: none;
+  background: var(--lkey); border-radius: 5px; box-shadow: var(--lkey-edge);
+  margin-bottom: 8px; padding: 16px 20px 18px;
+}
+.rows a:hover b { text-decoration: underline; }
+.rows b { font-size: 1.1rem; }
+.rows span { color: var(--ink-dim); }
+
+/* ---------- Pinrow page ---------- */
+.plans { background: var(--navy); color: var(--light); }
+.plans .lede { color: #c8d0dc; }
+.feats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px clamp(28px, 4vw, 56px); margin-top: 48px; }
+@media (max-width: 900px) { .feats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .feats { grid-template-columns: minmax(0, 1fr); } }
+.feats p { color: #b4bccb; margin: 0; }
+.editing { background: var(--lpanel); }
+.editing .lede, .editing figcaption { color: var(--ink-dim); }
+.editing .proj { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); }
+@media (max-width: 900px) { .editing .proj { grid-template-columns: minmax(0, 1fr); } }
+.editing figure img { filter: drop-shadow(0 18px 30px rgba(24,38,59,.16)); }
+.note { border-left: 4px solid #5446b0; padding: 2px 0 2px 18px; margin-top: 26px; max-width: 34em; }
+.keys { white-space: nowrap; }
+kbd {
+  display: inline-block; font: 700 .8em/1 "Atkinson", system-ui, sans-serif;
+  background: var(--key); color: var(--light); border-radius: 4px; padding: .32em .5em .3em;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.08); white-space: nowrap; vertical-align: .08em;
+}
+
+/* ---------- Footer ---------- */
+footer { background: var(--night); color: var(--light-dim); }
+footer .inner { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 32px clamp(32px, 6vw, 96px); }
+@media (max-width: 820px) { footer .inner { grid-template-columns: minmax(0, 1fr); } }
+footer .brand { color: var(--light); margin-bottom: 18px; }
+footer .cap { box-shadow: inset 0 1px 0 rgba(255,255,255,.1), 0 3px 0 #000; }
+footer b { color: var(--light); }
+footer a:hover { color: var(--light); }
