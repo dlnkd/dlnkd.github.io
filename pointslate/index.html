@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PointSlate (planned): a shortcut panel for KDE Plasma</title>
-<meta name="description" content="PointSlate is a planned panel of shortcut buttons for KDE Plasma on Wayland. Reopen a tab, find a word or pause music with one tap. Not built yet.">
-<meta property="og:title" content="PointSlate (planned)">
-<meta property="og:description" content="Reopen a tab, find a word or pause music with one tap. A planned shortcut panel for KDE Plasma.">
+<title>PointSlate: shortcut buttons for KDE Plasma</title>
+<meta name="description" content="PointSlate is a floating slate of shortcut and media buttons for KDE Plasma on Wayland. Reopen a tab, find a word or pause music with one click. Free beta.">
+<meta property="og:title" content="PointSlate">
+<meta property="og:description" content="Reopen a tab, find a word or pause music with one click. A floating slate of buttons for KDE Plasma, in beta.">
 <meta property="og:image" content="https://dlnkd.com/pointslate/panel.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/site.css">
@@ -18,37 +18,41 @@
     <a class="brand" href="/"><span class="cap" aria-hidden="true">d</span>dlnkd</a>
     <nav>
       <a class="opt" href="/#software">Software</a>
-      <a href="https://github.com/dlnkd/pointkeys/releases">Updates</a>
+      <a href="https://github.com/dlnkd/pointslate/releases">Updates</a>
       <a href="https://github.com/dlnkd">GitHub</a>
     </nav>
   </div>
   <div class="inner proj hero">
     <div>
-      <p class="status">Planned</p>
+      <p class="status">Beta</p>
       <h1>PointSlate</h1>
-      <p class="lede">Reopen a tab, find a word or pause music with one tap. PointSlate is a panel of shortcuts for your KDE desktop that stays beside the app you're using.</p>
-      <p class="note small">PointSlate isn't built yet. The pictures on this page are design drawings. There's nothing to download.</p>
+      <p class="lede">Reopen a tab, find a word or pause music with one click. PointSlate is a small slate of buttons that floats above your windows on KDE Plasma.</p>
+      <div class="actions">
+        <a class="go" href="https://github.com/dlnkd/pointslate/releases">Download the beta</a>
+        <a class="more" href="https://github.com/dlnkd/pointslate">Source code →</a>
+      </div>
+      <p class="note small">This is a new beta. It has been checked in virtual machines and used by its author on one PC, and by nobody else yet. Touchscreens are untested on real hardware.</p>
     </div>
     <figure>
-      <img src="panel.png" width="1136" height="678" alt="Design drawing of a PointSlate panel called Browser, marked Ready, with an Edit button and six tiles: New tab (Ctrl+T), Next tab (Ctrl+Tab), Reopen tab (Ctrl+Shift+T), Find (Ctrl+F), Address (Ctrl+L) and Play / pause">
-      <figcaption>The Browser panel. Tap a tile and the app you're using gets the shortcut.</figcaption>
+      <img src="panel.png" width="1280" height="752" alt="A PointSlate slate in the corner of a browser window, with six buttons: New tab (Ctrl+T), Next tab (Ctrl+Tab), Reopen tab (Ctrl+Shift+T), Find (Ctrl+F), Address (Ctrl+L) and Play / pause">
+      <figcaption>The Browser slate. Address was just clicked, so the browser has its address selected.</figcaption>
     </figure>
   </div>
 </header>
 
 <main>
 
-<section class="band plans" aria-labelledby="plans-title">
+<section class="band plans" aria-labelledby="does-title">
   <div class="inner">
-    <h2 id="plans-title">What it will do</h2>
-    <p class="lede">It's for a PC on your TV, a touch screen or a handheld in desktop mode, when the keyboard is out of reach.</p>
+    <h2 id="does-title">What it does</h2>
+    <p class="lede">It's for when your hand is on the mouse, at the desk or on the couch, and the keyboard is out of reach.</p>
     <div class="feats">
-      <div><h3>Shortcuts without the keyboard</h3><p>Each tile sends one shortcut, such as <span class="keys"><kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>T</kbd></span>, to the app you're using. The panel never takes the keyboard focus.</p></div>
-      <div><h3>One tap, one action</h3><p>Holding a tile never repeats it. Slide off a tile before letting go and nothing happens.</p></div>
-      <div><h3>Asks first</h3><p>Plasma asks you to allow keyboard access, and that's all PointSlate asks for: no screen sharing and no clipboard.</p></div>
-      <div><h3>Music controls</h3><p>Play, pause and skip in the music player you choose, while another app stays in front.</p></div>
-      <div><h3>Your own layouts</h3><p>Keep up to 12 panels, starting with Browser and Listening. Share one as a small file.</p></div>
-      <div><h3>Free, with everything</h3><p>One download for everyone, with every layout, feature and update included.</p></div>
+      <div><h3>Shortcuts without the keyboard</h3><p>A button sends one shortcut, such as <span class="keys"><kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>T</kbd></span>, to the app you're using. The slate never takes the keyboard focus.</p></div>
+      <div><h3>One click, one action</h3><p>Holding a button never repeats it. Slide off before letting go and nothing happens.</p></div>
+      <div><h3>Goes where you want it</h3><p>Drag it anywhere, pull a corner to resize it, and click its tray icon to hide it or bring it back.</p></div>
+      <div><h3>Music controls</h3><p>Play, pause and skip in your media player while another app stays in front.</p></div>
+      <div><h3>Your own slates</h3><p>Keep up to 12, starting with Browser and Listening. Share one as a small file.</p></div>
+      <div><h3>Free, with everything</h3><p>One download for everyone, with every feature and update included. No account.</p></div>
     </div>
   </div>
 </section>
@@ -56,21 +60,39 @@
 <section class="band editing" aria-labelledby="edit-title">
   <div class="inner proj">
     <div>
-      <h2 id="edit-title">Change a tile without setting it off</h2>
-      <p class="lede">The editor opens in its own window and works on a copy. Nothing is sent while you edit, and Cancel puts everything back. After you save, the panel waits until you turn it on again.</p>
+      <h2 id="edit-title">Make the buttons your own</h2>
+      <p class="lede">Right click a button to change it. Record a shortcut by pressing it, pick a color, one of 244 icons or your own image, and set how wide the button is. Nothing is sent while you edit.</p>
     </div>
     <figure>
-      <img src="editor.png" width="1584" height="787" alt="Design drawing of the PointSlate editor with the Reopen tab tile selected. Beside the panel are fields for its label and shortcut, six colors, and Move, Icon and Width buttons. Cancel and Save panel are at the top." loading="lazy">
-      <figcaption>The editor, with Reopen tab selected.</figcaption>
+      <img src="editor.png" width="1166" height="981" alt="The Edit slates window. On the left is the list of slates, in the middle a draft of the Browser slate, and on the right the label, shortcut, colors, image and icon of the Reopen tab button." loading="lazy">
+      <figcaption>The editing window, with Reopen tab selected.</figcaption>
     </figure>
   </div>
 </section>
 
-<section class="band" aria-labelledby="ready-title">
+<section class="band" aria-labelledby="ask-title">
   <div class="inner">
-    <h2 id="ready-title">When it's ready</h2>
-    <p class="lede">The first version will be a free download for KDE Plasma 6 on Wayland. Until then, PointKeys, an on-screen keyboard for the same setup, is available now.</p>
-    <div class="actions"><a class="more" href="/pointkeys/">Get PointKeys →</a></div>
+    <h2 id="ask-title">What it asks for</h2>
+    <p class="lede">To press shortcuts for you, PointSlate needs the keyboard, and Plasma asks you each time you start it. Plasma's question is called "Remote Control Requested" and also mentions the pointer, but PointSlate asks for the keyboard only.</p>
+    <p class="lede">Until you say yes, no button does anything. PointSlate can't see your screen or what you type, and it can't use the network.</p>
+  </div>
+</section>
+
+<section class="band help" id="install" aria-labelledby="install-title">
+  <div class="inner grid">
+    <div>
+      <h2 id="install-title">Install it</h2>
+      <p class="lede">You need KDE Plasma 6 on Wayland, a 64-bit Intel or AMD PC, a mouse, and Flatpak.</p>
+      <p>Download the <code>.flatpak</code> file, then run this in your download folder:</p>
+      <p><code>flatpak install --user PointSlate-*.flatpak</code></p>
+      <p>PointSlate is about 1.5 MB. If you don't have the GNOME 51 runtime yet, Flatpak also fetches that, about 600 MB, once.</p>
+    </div>
+    <ul class="rows">
+      <li><a href="https://github.com/dlnkd/pointslate/releases"><b>Download the beta</b><span>On GitHub, no account needed</span></a></li>
+      <li><a href="https://github.com/dlnkd/pointslate/blob/main/docs/install.md"><b>Install and remove</b><span>Every step, and what PointSlate may do</span></a></li>
+      <li><a href="https://github.com/dlnkd/pointslate/blob/main/docs/guide.md"><b>Guide</b><span>The first minute, changing buttons and known issues</span></a></li>
+      <li><a href="https://github.com/dlnkd/pointslate/blob/main/docs/report.md"><b>Something went wrong?</b><span>How to stop it, and how to report a problem</span></a></li>
+    </ul>
   </div>
 </section>
 
@@ -80,10 +102,10 @@
   <div class="inner">
     <div>
       <a class="brand" href="/"><span class="cap" aria-hidden="true">d</span>dlnkd</a>
-      <p><b>AI disclosure:</b> the code for PointKeys and for this site was written by an AI coding assistant (Claude). I designed and tested it.</p>
+      <p><b>AI disclosure:</b> the code for PointKeys, PointSlate and this site was written by an AI coding assistant (Claude). I designed and tested it.</p>
     </div>
     <div>
-      <p><a href="https://github.com/dlnkd">GitHub</a> · <a href="https://github.com/dlnkd/pointkeys/releases">Releases</a> · <a href="https://github.com/dlnkd/pointkeys/issues">Report a problem</a></p>
+      <p><a href="https://github.com/dlnkd">GitHub</a> · <a href="https://github.com/dlnkd/pointslate/releases">Releases</a> · <a href="https://github.com/dlnkd/pointslate/issues">Report a problem</a></p>
       <p>Typeface: Atkinson Hyperlegible (SIL OFL).</p>
     </div>
   </div>
