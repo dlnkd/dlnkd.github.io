@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PointSlate: shortcut buttons for KDE Plasma</title>
-<meta name="description" content="PointSlate is a floating slate of shortcut and media buttons for KDE Plasma on Wayland. Reopen a tab, find a word or pause music with one click. Free beta.">
+<title>PointSlate: shortcut buttons for KDE Plasma and Windows</title>
+<meta name="description" content="PointSlate is a floating slate of shortcut and media buttons for KDE Plasma on Wayland and Windows 11. Reopen a tab, find a word or pause music with one click. Free beta.">
 <meta property="og:title" content="PointSlate">
-<meta property="og:description" content="Reopen a tab, find a word or pause music with one click. A floating slate of buttons for KDE Plasma, in beta.">
+<meta property="og:description" content="Reopen a tab, find a word or pause music with one click. A floating slate of buttons for KDE Plasma and Windows 11, in beta.">
 <meta property="og:image" content="https://dlnkd.com/pointslate/browser.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/site.css">
@@ -26,12 +26,13 @@
     <div>
       <p class="status">Beta</p>
       <h1>PointSlate</h1>
-      <p class="lede">Reopen a tab, find a word or pause music with one click. PointSlate is a small slate of buttons that floats above your windows on KDE Plasma.</p>
+      <p class="lede">Reopen a tab, find a word or pause music with one click. PointSlate is a small slate of buttons that floats above your windows on KDE Plasma and Windows 11.</p>
       <div class="actions">
-        <a class="go" href="https://github.com/dlnkd/pointslate/releases">Download the beta</a>
+        <a class="go" href="https://github.com/dlnkd/pointslate/releases/tag/v0.1.3">Download for Linux</a>
+        <a class="go" href="https://github.com/dlnkd/pointslate/releases/tag/v0.1.3-windows">Download for Windows</a>
         <a class="more" href="https://github.com/dlnkd/pointslate">Source code →</a>
       </div>
-      <p class="note small">This is a new beta. It has been checked in virtual machines and used by its author on one PC, and by nobody else yet. Touchscreens are untested on real hardware.</p>
+      <p class="note small">This is a new beta. It has been checked in virtual machines and used by its author on one PC, and by nobody else yet. Touchscreens are untested on real hardware. The Windows version is newer still, and was only tried in one virtual machine.</p>
     </div>
     <figure>
       <img src="browser.jpg" width="1120" height="616" alt="The Browser slate on a colorful desktop: New tab (Ctrl+T), Next tab (Ctrl+Tab), Reopen tab (Ctrl+Shift+T), Find (Ctrl+F), Address (Ctrl+L), and Play / pause for the music player Elisa">
@@ -87,8 +88,9 @@
 <section class="band" aria-labelledby="ask-title">
   <div class="inner">
     <h2 id="ask-title">What it asks for</h2>
-    <p class="lede">To press shortcuts for you, PointSlate needs the keyboard, and Plasma asks you each time you start it. Plasma's question is called "Remote Control Requested" and also mentions the pointer, but PointSlate asks for the keyboard only.</p>
+    <p class="lede">On Linux, PointSlate needs your permission to press shortcuts for you. Plasma asks when you start it, and you can choose not to be asked again. Plasma's question is called "Remote Control Requested" and also mentions the pointer, but PointSlate asks for the keyboard only.</p>
     <p class="lede">Until you say yes, no button does anything. PointSlate can't see your screen or what you type, and it can't use the network.</p>
+    <p class="lede">Windows lets every program press keys, so it asks nothing. PointSlate still presses only what a button says, when you click it. It sees the keys you press only while you record a shortcut.</p>
   </div>
 </section>
 
@@ -96,14 +98,20 @@
   <div class="inner grid">
     <div>
       <h2 id="install-title">Install it</h2>
-      <p class="lede">You need KDE Plasma 6 on Wayland, a 64-bit Intel or AMD PC, a mouse, and Flatpak.</p>
-      <p>Download the <code>.flatpak</code> file, then run this in your download folder:</p>
+      <p class="lede">You need a mouse and a 64-bit Intel or AMD PC, with KDE Plasma 6 on Wayland or with Windows 11.</p>
+      <h3>On Linux</h3>
+      <p>You also need Flatpak. Download the <code>.flatpak</code> file, then run this in your download folder:</p>
       <p><code>flatpak install --user PointSlate-*.flatpak</code></p>
       <p>PointSlate is about 1.5 MB. If you don't have the GNOME 51 runtime yet, Flatpak also fetches that, about 600 MB, once.</p>
+      <h3>On Windows 11</h3>
+      <p>Download <code>PointSlate-0.1.3-setup.exe</code>, about 14 MB, and run it. It needs no administrator.</p>
+      <p>The installer isn't signed, so Windows will probably say that it protected your PC. Choose <b>More info</b>, then <b>Run anyway</b>. The download page shows how to check the file first.</p>
     </div>
     <ul class="rows">
-      <li><a href="https://github.com/dlnkd/pointslate/releases"><b>Download the beta</b><span>On GitHub, no account needed</span></a></li>
-      <li><a href="https://github.com/dlnkd/pointslate/blob/main/docs/install.md"><b>Install and remove</b><span>Every step, and what PointSlate may do</span></a></li>
+      <li><a href="https://github.com/dlnkd/pointslate/releases/tag/v0.1.3"><b>Download for Linux</b><span>On GitHub, no account needed</span></a></li>
+      <li><a href="https://github.com/dlnkd/pointslate/releases/tag/v0.1.3-windows"><b>Download for Windows</b><span>A first beta, also on GitHub</span></a></li>
+      <li><a href="https://github.com/dlnkd/pointslate/blob/main/docs/install.md"><b>Install and remove on Linux</b><span>Every step, and what PointSlate may do</span></a></li>
+      <li><a href="https://github.com/dlnkd/pointslate/blob/main/docs/windows.md"><b>PointSlate on Windows</b><span>What is different, known issues and how to remove it</span></a></li>
       <li><a href="https://github.com/dlnkd/pointslate/blob/main/docs/guide.md"><b>Guide</b><span>The first minute, changing buttons and known issues</span></a></li>
       <li><a href="https://github.com/dlnkd/pointslate/blob/main/docs/report.md"><b>Something went wrong?</b><span>How to stop it, and how to report a problem</span></a></li>
     </ul>
